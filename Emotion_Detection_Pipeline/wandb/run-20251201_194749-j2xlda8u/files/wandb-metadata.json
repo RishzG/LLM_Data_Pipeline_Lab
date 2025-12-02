@@ -1,0 +1,40 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "CPython 3.13.7",
+  "startedAt": "2025-12-02T02:47:49.583804Z",
+  "program": "c:\\Users\\rishi\\Desktop\\mlops_labs\\MLOps\\Labs\\Data_Labs\\Emotion_Detection_Pipeline\\Lab2_Emotion_Streaming.ipynb",
+  "codePath": "c:\\Users\\rishi\\Desktop\\mlops_labs\\MLOps\\Labs\\Data_Labs\\Emotion_Detection_Pipeline\\Lab2_Emotion_Streaming.ipynb",
+  "codePathLocal": "Lab2_Emotion_Streaming.ipynb",
+  "git": {
+    "remote": "https://github.com/RishzG/MLOps.git",
+    "commit": "a47fef6ac50f3982159d0764a21daeeb99f3da8d"
+  },
+  "email": "rishikganta1@gmail.com",
+  "root": "c:\\Users\\rishi\\Desktop\\mlops_labs\\MLOps\\Labs\\Data_Labs\\Emotion_Detection_Pipeline",
+  "host": "Rishik-laptop",
+  "executable": "c:\\Users\\rishi\\Desktop\\mlops_labs\\MLOps\\Labs\\Data_Labs\\.venv\\Scripts\\python.exe",
+  "cpu_count": 8,
+  "cpu_count_logical": 16,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "1021821579264",
+      "used": "890815954944"
+    }
+  },
+  "memory": {
+    "total": "16308531200"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "memoryTotal": "8585740288",
+      "cudaCores": 3072,
+      "architecture": "Ada",
+      "uuid": "GPU-3ecdd459-b7e3-6ef4-16b0-be82c97fb336"
+    }
+  ],
+  "cudaVersion": "12.7",
+  "writerId": "18od780pc2vw415cb4r9e2wm3scaqpm7"
+}

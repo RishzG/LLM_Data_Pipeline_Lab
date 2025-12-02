@@ -1,0 +1,75 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            c8oywrl75x23qqgf6l5yhgqvjgs4g0at:
+                codePath: c:\Users\rishi\Desktop\mlops_labs\MLOps\Labs\Data_Labs\Emotion_Detection_Pipeline\Lab2_Emotion_Streaming.ipynb
+                codePathLocal: Lab2_Emotion_Streaming.ipynb
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "12.7"
+                disk:
+                    /:
+                        total: "1021821579264"
+                        used: "890816729088"
+                email: rishikganta1@gmail.com
+                executable: c:\Users\rishi\Desktop\mlops_labs\MLOps\Labs\Data_Labs\.venv\Scripts\python.exe
+                git:
+                    commit: a47fef6ac50f3982159d0764a21daeeb99f3da8d
+                    remote: https://github.com/RishzG/MLOps.git
+                gpu: NVIDIA GeForce RTX 4060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 3072
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4060 Laptop GPU
+                      uuid: GPU-3ecdd459-b7e3-6ef4-16b0-be82c97fb336
+                host: Rishik-laptop
+                memory:
+                    total: "16308531200"
+                os: Windows-11-10.0.26200-SP0
+                program: c:\Users\rishi\Desktop\mlops_labs\MLOps\Labs\Data_Labs\Emotion_Detection_Pipeline\Lab2_Emotion_Streaming.ipynb
+                python: CPython 3.13.7
+                root: c:\Users\rishi\Desktop\mlops_labs\MLOps\Labs\Data_Labs\Emotion_Detection_Pipeline
+                startedAt: "2025-12-02T02:48:16.191751Z"
+                writerId: c8oywrl75x23qqgf6l5yhgqvjgs4g0at
+        m: []
+        python_version: 3.13.7
+        t:
+            "1":
+                - 1
+                - 11
+                - 49
+                - 51
+            "2":
+                - 1
+                - 11
+                - 49
+                - 51
+            "3":
+                - 2
+                - 13
+                - 15
+                - 16
+            "4": 3.13.7
+            "5": 0.23.0
+            "6": 4.57.3
+            "8":
+                - 1
+                - 2
+                - 3
+            "10":
+                - 21
+            "12": 0.23.0
+            "13": windows-amd64
+batch_size:
+    value: 8
+dataset:
+    value: dair-ai/emotion
+max_length:
+    value: 128
+model:
+    value: distilbert-base-uncased
+num_batches_to_process:
+    value: 50
